@@ -1,2 +1,6 @@
+
+Bonjour shell,
+le shell est chargé  de faire l'interméditaire entre le systéme d'exploitation et l'utilisateur grâce aux lignes de commandes  saisies par ce dernier
+
 Bonjour shell,
 le shell est chargé  de faire l'interméditaire entre le systéme d'exploitation et l'utilisateur grâce aux lignes de commandes  saisies par ce dernier
